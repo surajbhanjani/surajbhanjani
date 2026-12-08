@@ -167,11 +167,6 @@ const suraj = {
 
 ## 📊 GitHub stats
 
-<!-- Generated daily by .github/workflows/metrics.yml (lowlighter/metrics), so it never hits a rate-limited public server -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/surajbhanjani/surajbhanjani/output/metrics.overview.svg" alt="GitHub overview" width="100%">
-</p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=surajbhanjani&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub streak">
 </p>
